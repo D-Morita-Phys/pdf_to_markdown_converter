@@ -271,9 +271,6 @@ Run type checking using mypy:
 mypy src/ main/
 ```
 
-## License
-
-This project is released under the MIT License.
 
 ## Author
 
