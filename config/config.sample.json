@@ -1,0 +1,5 @@
+{
+  "pdf_dir": "../pdf",
+  "markdown_dir": "../markdown",
+  "description": "Configuration file for PDF to Markdown converter. Paths are relative to the config directory. Please rename this file to config.json and update the paths accordingly."
+}
